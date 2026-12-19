@@ -481,6 +481,17 @@ button { font-family: "Noto", sans-serif; }
   .tl-name { font-size: 19px; }
 }
 @media (max-height: 520px) {
+  /* 가로 전화 — 컴팩트 타이틀 */
+  .title-top { padding-top: calc(5px + env(safe-area-inset-top)); }
+  .title-body { padding: 0 18px calc(8px + env(safe-area-inset-bottom)); }
+  .kicker { font-size: 10px; letter-spacing: 1.6px; margin-bottom: 1px; }
+  .logo { font-size: clamp(40px, 11vh, 52px); letter-spacing: 1px; }
+  .logo-en { font-size: 10px; letter-spacing: 5px; margin-top: 1px; }
+  .tagline { display: none; }
+  .title-menu { max-width: 360px; gap: 6px; }
+  .title-menu .btn.big { height: 44px; font-size: 18px; border-radius: 14px; }
+  .title-menu .row2 .btn { height: 34px; font-size: 12.5px; border-radius: 11px; }
+  .title-foot { margin-top: 6px; font-size: 10.5px; gap: 6px; }
   /* 가로 전화 — 컴팩트 HUD */
   #f-hud { flex-direction: row; align-items: center; gap: 8px; padding: 5px 8px 14px; }
   #fh-pause { order: 9; }
